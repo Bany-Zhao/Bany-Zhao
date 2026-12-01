@@ -12,17 +12,17 @@
 <tr>
 <td valign="top" width="50%">
 
+#### 💼 Internships
+
+- <img src="https://github.com/Kwai.png?size=40" width="18" height="18" align="absmiddle" alt="Kuaishou" /> **Kuaishou** &nbsp;<code>2026.09 – Present</code><br/>Speech search · ASR inference optimization on vLLM
+- <img src="assets/immotors.svg" width="18" height="18" align="absmiddle" alt="IM Motors" /> **IM Motors** &nbsp;<code>2026.07 – 2026.09</code><br/>E-commerce customer-service agent · agentic RL (SFT + GRPO)
+
 #### 🚀 What I'm working on
 
 - 🤖 **Kairos Trader** — multi-agent swing-trading system: LangGraph pipeline with IBKR live/paper execution
 - 🔎 **RAG retrieval** — Milvus hybrid retrieval; a ticker hard filter lifts recall by 20–29 pp over a 70.6% baseline
 - ☕ **Java backend** — analyst-service: Caffeine + Redis two-level cache, Bloom filter, Redisson distributed lock, RocketMQ
 - 🧪 **Agentic RL** — full-parameter SFT + GRPO on Qwen3-8B with verl (4× A100)
-
-#### 💼 Internships
-
-- <img src="https://github.com/Kwai.png?size=40" width="18" height="18" align="absmiddle" alt="Kuaishou" /> **Kuaishou** &nbsp;<code>2026.09 – Present</code><br/>Speech search · ASR inference optimization on vLLM
-- <img src="assets/immotors.svg" width="18" height="18" align="absmiddle" alt="IM Motors" /> **IM Motors** &nbsp;<code>2026.07 – 2026.09</code><br/>E-commerce customer-service agent · agentic RL (SFT + GRPO)
 
 </td>
 <td valign="top" width="48%">
