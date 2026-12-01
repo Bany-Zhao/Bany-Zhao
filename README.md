@@ -1,8 +1,10 @@
 ### Hi there 👋
 
-- CS student at **Zhejiang University** (浙江大学,qs TOP50).
-- Building **Kairos** — a multi-agent US-equity swing-trading platform (LLM research agents + Java execution services).
-- Interested in LLM Agents, RAG, Agentic RL and high-concurrency backend.
+- CS student at **Zhejiang University** (QS Top 50)
+- Building **Kairos** — a multi-agent US-equity swing-trading platform (LLM research agents + Java execution services)
+- Open-source contributor to <img src="https://github.com/vllm-project.png?size=40" width="18" height="18" align="absmiddle" alt="vLLM" /> <a href="https://github.com/vllm-project/vllm/pull/69678"><b>@vllm-project</b></a>
+- Interested in AI infrastructure, LLM agents, RAG, agentic RL, and high-concurrency backend systems
+- 📫 Reach me: [hongwei7227@gmail.com](mailto:hongwei7227@gmail.com)
 
 ---
 
@@ -12,10 +14,15 @@
 
 #### 🚀 What I'm working on
 
-- 🤖 **Kairos Trader** — multi-agent swing trading, LangGraph pipeline + IBKR live/paper execution
-- 🔎 **RAG retrieval** — Milvus hybrid retrieval, recall 70.6% → ticker hard-filter +20~29pp
-- ☕ **Java backend** — analyst-service: Caffeine + Redis two-level cache, Bloom filter, Redisson lock, RocketMQ
-- 🧪 **Agentic RL** — full SFT + GRPO on Qwen3-8B with verl (4×A100)
+- 🤖 **Kairos Trader** — multi-agent swing-trading system: LangGraph pipeline with IBKR live/paper execution
+- 🔎 **RAG retrieval** — Milvus hybrid retrieval; a ticker hard filter lifts recall by 20–29 pp over a 70.6% baseline
+- ☕ **Java backend** — analyst-service: Caffeine + Redis two-level cache, Bloom filter, Redisson distributed lock, RocketMQ
+- 🧪 **Agentic RL** — full-parameter SFT + GRPO on Qwen3-8B with verl (4× A100)
+
+#### 💼 Internships
+
+- <img src="https://github.com/Kwai.png?size=40" width="18" height="18" align="absmiddle" alt="Kuaishou" /> **Kuaishou** &nbsp;<code>2026.09 – Present</code><br/>Speech search · ASR inference optimization on vLLM
+- <img src="assets/immotors.svg" width="18" height="18" align="absmiddle" alt="IM Motors" /> **IM Motors** &nbsp;<code>2026.07 – 2026.09</code><br/>E-commerce customer-service agent · agentic RL (SFT + GRPO)
 
 </td>
 <td valign="top" width="48%">
@@ -31,7 +38,7 @@
 
 #### 📌 Repos
 
-- [trader](https://github.com/hongwei7227-hub/trader) — multi-agent trading system
+- [traderproject](https://github.com/hongwei7227-hub/traderproject) — multi-agent trading system
 - [AiHub](https://github.com/hongwei7227-hub/AiHub) — Java backend services
 - [cst2](https://github.com/hongwei7227-hub/cst2) — TypeScript frontend
 
