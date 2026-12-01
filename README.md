@@ -2,7 +2,7 @@
 
 - CS student at **Zhejiang University** (QS Top 50)
 - Building **Kairos** — a multi-agent US-equity swing-trading platform (LLM research agents + Java execution services)
-- Open-source contributor to <img src="https://github.com/vllm-project.png?size=40" width="18" height="18" align="absmiddle" alt="vLLM" /> <a href="https://github.com/vllm-project/vllm/pull/69678"><b>@vllm-project</b></a>
+- Open-source contributor to <img src="https://github.com/vllm-project.png?size=40" width="18" height="18" align="absmiddle" alt="vLLM" /> <a href="https://github.com/vllm-project/vllm"><b>@vllm-project</b></a>
 - Interested in AI infrastructure, LLM agents, RAG, agentic RL, and high-concurrency backend systems
 - 📫 Reach me: [hongwei7227@gmail.com](mailto:hongwei7227@gmail.com)
 
